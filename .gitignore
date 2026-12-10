@@ -27,6 +27,7 @@ my-upload-key.jks
 seismosafe-release-key.jks
 *.jks
 *.keystore
+app/src/main/assets/adi-registration.properties
 !debug.keystore
 
 # Dashboard web build & dependencies
