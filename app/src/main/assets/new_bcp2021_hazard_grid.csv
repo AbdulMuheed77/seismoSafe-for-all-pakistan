@@ -1,0 +1,24 @@
+lon,lat: -1
+pos of 60.98894: -1
+context around 60.98894: ''
+Line 600: keys=['step_index', 'source', 'type', 'status', 'created_at', 'tool_calls'], type=PLANNER_RESPONSE
+content type: <class 'str'> length: 0
+pos of lon,lat: -1
+pos of 60.98894: -1
+context around 60.98894: ''
+Line 602: keys=['step_index', 'source', 'type', 'status', 'created_at', 'tool_calls'], type=PLANNER_RESPONSE
+content type: <class 'str'> length: 0
+pos of lon,lat: -1
+pos of 60.98894: -1
+context around 60.98894: ''
+Line 606: keys=['step_index', 'source', 'type', 'status', 'created_at', 'thinking', 'tool_calls'], type=PLANNER_RESPONSE
+content type: <class 'str'> length: 0
+pos of lon,lat: -1
+pos of 60.98894: -1
+context around 60.98894: ''
+Line 610: keys=['step_index', 'source', 'type', 'status', 'created_at', 'tool_calls'], type=PLANNER_RESPONSE
+content type: <class 'str'> length: 0
+pos of lon,lat: -1
+pos of 60.98894: -1
+context around 60.98894: ''
+
