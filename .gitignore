@@ -1,0 +1,37 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+*.log
+build_log.txt
+build_output.txt
+build_result.txt
+bundle_log.txt
+
+# Android Signing Credentials - NEVER commit these
+keystore.properties
+my-upload-key.jks
+seismosafe-release-key.jks
+*.jks
+*.keystore
+!debug.keystore
+
+# Dashboard web build & dependencies
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env.local
+.vercel
